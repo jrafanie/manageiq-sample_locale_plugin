@@ -1,0 +1,41 @@
+{
+  "domain": "app",
+  "locale_data": {
+    "app": {
+      "": {
+        "Project-Id-Version": "sample_locale_plugin 1.0.0",
+        "Report-Msgid-Bugs-To": "",
+        "PO-Revision-Date": "2026-03-24 16:13-0400",
+        "Last-Translator": "FULL NAME <EMAIL@ADDRESS>",
+        "Language-Team": "English",
+        "Language": "en",
+        "MIME-Version": "1.0",
+        "Content-Type": "text/plain; charset=UTF-8",
+        "Content-Transfer-Encoding": "8bit",
+        "Plural-Forms": "nplurals=; plural=;",
+        "lang": "en",
+        "domain": "app",
+        "plural_forms": "nplurals=; plural=;"
+      },
+      "Demonstrates plugin-specific translation management": [
+        ""
+      ],
+      "ManageIQ Sample Locale Plugin": [
+        ""
+      ],
+      "Sample Locale Plugin": [
+        ""
+      ],
+      "This plugin demonstrates separate translation management": [
+        ""
+      ],
+      "Welcome to the Sample Locale Plugin": [
+        ""
+      ],
+      "You have %{count} item": [
+        "",
+        ""
+      ]
+    }
+  }
+}
